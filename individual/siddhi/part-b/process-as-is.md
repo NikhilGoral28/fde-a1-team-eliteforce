@@ -1,6 +1,6 @@
 # Part B4: As-is process (how the work happens today)
 
-**Student: Siddhi Patil**  |  **Case:** FleetCare for Konkan Freight Lines (KFL)
+**Case:** FleetCare for Konkan Freight Lines (KFL)
 
 > **Source tags:** (Farah) (Rohan) (Neha) = interview · (shadowing) = Nashik shadowing note · (calculation) · (assumption) · (case fact sheet).
 >
