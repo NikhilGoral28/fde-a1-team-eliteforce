@@ -1,6 +1,6 @@
 # Part B1: Outcome statements
 
-**Student: Siddhi Patil**  |  **Case:** FleetCare for Konkan Freight Lines (KFL)
+ **Case:** FleetCare for Konkan Freight Lines (KFL)
 
 > **Source tags:** (Farah) (Rohan) (Neha) = interview · (shadowing) = Nashik shadowing note · (calculation) = worked out, working shown · (assumption) = a guess, with a way to check it · (case fact sheet) = Section 1.2 of the assignment.
 
