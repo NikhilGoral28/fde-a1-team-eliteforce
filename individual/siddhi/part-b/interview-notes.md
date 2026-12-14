@@ -1,6 +1,6 @@
 # Part B2: Interview notes (3 interviews + shadowing, combined)
 
-**Student: Siddhi Patil**  |  **Case:** FleetCare for Konkan Freight Lines (KFL)
+**Case:** FleetCare for Konkan Freight Lines (KFL)
 
 > **Source tags:** (Farah) = Interview 1, Farah Sheikh, Head of Fleet Operations · (Rohan) = Interview 2, Rohan Kulkarni, Depot Manager, Nagpur · (Neha) = Interview 3, Neha Pillai, Accounts Executive, Nashik · (shadowing) = Nashik workshop, Monday 07:30–09:30 · (calculation) · (assumption) · (case fact sheet) = Section 1.2.
 > Every quote is word for word from the case pack.
