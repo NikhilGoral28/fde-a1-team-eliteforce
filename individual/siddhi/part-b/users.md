@@ -1,6 +1,6 @@
 # Part B5: Users and sizing
 
-**Student: Siddhi Patil**  |  **Case:** FleetCare for Konkan Freight Lines (KFL)
+**Case:** FleetCare for Konkan Freight Lines (KFL)
 
 > **Source tags:** (Farah) (Rohan) (Neha) = interview · (shadowing) = Nashik shadowing note · (calculation) = worked out, formula shown · (assumption) = a guess, with a way to check it · (case fact sheet) = Section 1.2 (420 trucks; 26 working days a month).
 > **Rounding rule:** calculations keep full precision and only the final answer is rounded. Rounded figures are marked ≈.
