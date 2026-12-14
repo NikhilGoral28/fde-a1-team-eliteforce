@@ -1,6 +1,6 @@
 # Part B3: Stakeholder map
 
-**Student: Siddhi Patil**  |  **Case:** FleetCare for Konkan Freight Lines (KFL)
+**Case:** FleetCare for Konkan Freight Lines (KFL)
 
 > **Source tags:** (Farah) (Rohan) (Neha) = interview · (shadowing) · (calculation) · (assumption) · (case fact sheet) = Section 1.2.
 > The High/Low ratings are my judgement from the case evidence (assumption). I would check them with Farah in the first week.
