@@ -26,12 +26,12 @@ Here are three main differences:
 
 ## A3. Interview questions
 
-**Weak question 1 (exact wording):** “Is six days normal?”
+**Weak question 1 :** “Is six days normal?”
 
 - **What is wrong:** This question can be answered with just yes or no. It does not help us understand what caused the delay.
 - **My improved question:** “Can you take me through the last repair that kept a truck off the road for several days? What happened from the time the driver reported the problem until the truck was ready again?”
 
-**Weak question 2 (exact wording):** “The process is really slow, isn't it?”
+**Weak question 2:** “The process is really slow, isn't it?”
 
 - **What is wrong:** This question already suggests that the process is slow, so it may influence the answer.
 - **My improved question:** “Please describe the most recent repair approval that took longer than expected. Where was it waiting, and what caused the delay?”
