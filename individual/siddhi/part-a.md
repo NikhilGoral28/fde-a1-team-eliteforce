@@ -1,6 +1,6 @@
 # Assignment 1 · Part A: Concept check
 
-**Student: Siddhi Patil**  |  **Case:** FleetCare for Konkan Freight Lines (KFL)
+**Case:** FleetCare for Konkan Freight Lines (KFL)
 
 > **Source tags used:** (Farah) (Rohan) (Neha) = said in interview · (shadowing) = Nashik shadowing note · (calculation) = worked out · (assumption) = a guess, with a way to check it · (case fact sheet) = Section 1.2 of the assignment.
 > Every answer gives **Answer** and **Reason**.
