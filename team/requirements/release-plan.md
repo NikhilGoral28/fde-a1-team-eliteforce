@@ -4,16 +4,16 @@
 
 The release plan is based on the team discovery documents, event storming and story map. We have divided FleetCare into five releases so that the team can validate the basic workflow first and then improve the business outcomes.
 
-The release scope and intermediate targets are proposed by the team and require validation.
+The release plan prioritizes KFL's business needs, operational constraints and KPI targets. Proposed intermediate targets are marked as assumptions.
 
 ## 1. Business KPIs
 
 | KPI | Current value | Client target | Source |
 |---|---|---|---|
-| Average VOR | 4.5 days | Under 2 days | (Farah) |
-| Repeat repairs | 27% | 10% | (Farah) |
-| Overdue servicing | 35% | Under 5% | (Farah) |
-| Held invoice clearance | Approximately 9 days | Not specified | (Neha) |
+| Average VOR | 4.5 days (Farah) | Under 2 days (Farah) | (Farah) |
+| Repeat repairs | 27% (Farah) | 10% (Farah) | (Farah) |
+| Overdue servicing | 35% (Farah) | Under 5% (Farah) | (Farah) |
+| Held invoice clearance | Approximately 9 days (Neha) | Not specified | (Neha) |
 
 ## 2. Release Plan
 
